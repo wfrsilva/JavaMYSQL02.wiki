@@ -1,3 +1,5 @@
+http://clubedosgeeks.com.br/programacao/java/criando-uma-aplicacao-java-com-swing-e-conectando-a-um-banco-de-dados-mysql
+
 Criando uma Aplicação Java com Swing e Conectando a um Banco de Dados MySQL
  Francisco de Assis  27 de janeiro de 2014  Banco de dados, Java, Programação 26
 Bem vindos, nesse tutorial mostro uma pequena aplicação em java,  cadastro de clientes; estaremos implementando a interface da nossa aplicação e inserindo a codificação para conexão com o banco de dados MySQL.
@@ -1481,3 +1483,4 @@ Projeto + SQL
 É isso ai, espero que gostem, envie sua sugestão, o que você gostaria que mostra-se aqui no Clube dos Geeks?
 
 Até a próxima.
+http://clubedosgeeks.com.br/programacao/java/criando-uma-aplicacao-java-com-swing-e-conectando-a-um-banco-de-dados-mysql
